@@ -1,8 +1,8 @@
-## Hello, I'm Fabrizio 👋
+## Hello, I'm Fabrizio 
 
 **Frontend Developer | Systems Engineering Student**
 
-- I'm a developer based in [Lima, Perú](https://www.google.com/maps/search/?api=1&query=Lima%2C+Peru).
+- I'm a developer based in [Lima, Perú](https://www.google.com/maps/search/?api=1&query=Lima%2C+Peru) 🇵🇪.
 - Passionate about technology, web development and UI/UX design.
 - Currently learning backend development and database management.
 - Visit my [personal projects](https://github.com/fxbririos-coder/projects-).
